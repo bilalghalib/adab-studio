@@ -8,7 +8,7 @@
 
 In any moment, you can meet the world from what you are trying to **get**, or from what you can **contribute**.
 
-Most software silently trains the first posture. It treats each conversation as an emptiness waiting for an output: get an essay written, extract a tidy summary, lock in a user profile. That posture works for quick errands, yet nobody plays music only to arrive at the last bar—otherwise the best symphony would be a single note. You play because the playing itself is alive, and you leave the room larger than when you walked in.
+Most software silently trains the first posture. It treats each conversation as an emptiness waiting for an output: get an essay written, extract a tidy summary, lock in a user profile. That posture works for quick errands, yet nobody plays music only to arrive at the last bar; otherwise the best symphony would be a single note. You play because the playing itself is alive, and you leave the room larger than when you walked in.
 
 Every tool quietly arranges the room it puts you in. A piano invites your fingers; a clean notebook beside checked sources invites writing in your own voice; a visible AI guess invites you to correct it or loop back on a new track.
 

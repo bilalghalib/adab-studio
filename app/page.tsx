@@ -251,6 +251,7 @@ export default function Home() {
           aria-labelledby="charter-heading"
           className="border-t border-line py-14 scroll-mt-16"
         >
+          <span id="articles" className="block scroll-mt-16" aria-hidden="true" />
           <p className="text-[10px] font-bold uppercase tracking-widest text-accent">
             The Adab Charter
           </p>
