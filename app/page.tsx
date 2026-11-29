@@ -1,51 +1,50 @@
-import { CharterConsentBar } from "./charter-bar";
-import { OneDegreeLab } from "./one-degree-lab";
+import { RoomInvitationLab } from "./room-lab";
 
 const ARTICLES = [
   {
     roman: "I",
-    title: "Practice Over Replacement",
-    body: "Every piece of work makes two things: the work on the table, and the person who becomes able to do it again. Automate the drudgery a person gladly hands over; guard the struggle where an ear, a hand, a voice, or a judgment is formed. Scaffolding exists so the learner outgrows it.",
+    title: "Start from fullness, protect the craft",
+    body: "A piece of real work creates two things: what sits on the table, and the person who becomes more able to do it again. Let software carry the tedious parts while leaving the joyful struggle where an ear, a voice, a hand, or a judgment comes alive.",
   },
   {
     roman: "II",
-    title: "Provenance Over Fluency",
-    body: "A picture of the world is not the world, and a model of a person is not the person. Verbatim human words, read passages, code-computed numbers, and machine guesses remain visibly distinct. Where text cannot settle a question, honest software points back outside itself: go read the source, run the check, or call the person.",
+    title: "Keep the world visible beside the answer",
+    body: "A summary of a book is not the book, and a model of a person is not the person. Verbatim human words, checked passages, calculated numbers, and AI guesses stay clearly apart, and whenever text cannot settle a question, the tool points back out to a source or a person.",
   },
   {
     roman: "III",
-    title: "Living Intent Over Frozen Profiles",
-    body: "People rarely hold their real intent finished at turn one; we discover what we mean halfway through writing a paragraph or hearing an objection. Software must show what a prompt assumes about your goal, accept a change of direction, and let even an accurate memory from yesterday expire because the person who said it has grown.",
+    title: "Hold intention lightly as thinking unfolds",
+    body: "Nobody walks into meaningful work with their final mind already made up. Our tools show what a prompt or plan assumes about your goal, invite you to loop back and redirect at any turn, and let old accurate memories retire cleanly when you change course.",
   },
   {
     roman: "IV",
-    title: "Named Humans Over Faceless Automation",
-    body: "Human capacity scales safely through classrooms, studios, and neighbourhoods modeled on mutual aid (awnah), where every consequential choice keeps a named, reachable human steward (khilafa). Faster computation must buy people time to pick up the phone while Thursday's plan can still change, never spend their trust before anyone is asked.",
+    title: "Buy time for the people in the room",
+    body: "Technology builds lasting power when it helps friends, classrooms, and neighbourhoods act with greater care (awnah) under named human stewards (khilafa). Fast research exists so a principal can call the food pantry while Thursday's plan can still change.",
   },
   {
     roman: "V",
-    title: "Open Ground Over Walled Silos",
-    body: "Any interface can be re-coded in a weekend; earned trust and personal history cannot. Your notebooks, ink strokes, community notices, and confirmed context belong in open formats on ground you choose: a file on your own laptop, equipment run by your school or community, or a host you can leave at any hour with read receipts intact.",
+    title: "Build on open, movable ground",
+    body: "Interfaces come and go in a weekend; real notebooks, ink, and trust should stay yours forever. Your records live in open, portable formats on your laptop, your community's equipment, or a host you can leave anytime with every read accounted for.",
   },
 ];
 
 export default function Home() {
   return (
-    <div className="min-h-screen pb-28">
-      {/* Minimal Header */}
+    <div className="min-h-screen pb-16">
+      {/* Clean Header */}
       <nav className="sticky top-0 z-10 border-b border-line bg-paper/90 backdrop-blur-sm">
         <div className="mx-auto flex max-w-[760px] items-center justify-between px-6 py-4">
           <span className="serif text-lg font-normal tracking-tight text-ink">
             Adab Studio
           </span>
           <div className="flex items-center gap-5 text-xs font-medium text-muted">
-            <a href="#why" className="hover:text-ink transition-colors">
-              Why
+            <a href="#philosophy" className="hover:text-ink transition-colors">
+              Philosophy
             </a>
             <a href="#works" className="hover:text-ink transition-colors">
-              Instruments
+              Tools
             </a>
-            <a href="#articles" className="hover:text-ink transition-colors">
+            <a href="#charter" className="hover:text-ink transition-colors">
               Charter
             </a>
           </div>
@@ -53,7 +52,7 @@ export default function Home() {
       </nav>
 
       <main className="mx-auto max-w-[760px] px-6">
-        {/* ─── ABOVE THE FOLD: Short, Electric, Hopeful (~150 words) ─── */}
+        {/* ─── Opening ─── */}
         <header className="pt-14 pb-12 sm:pt-20 sm:pb-14 border-b border-line">
           <h1 className="text-4xl leading-[1.1] tracking-tight text-ink sm:text-6xl">
             <span className="italic text-accent">Right time.</span>{" "}
@@ -63,94 +62,90 @@ export default function Home() {
 
           <div className="serif mt-8 space-y-5 text-xl leading-[1.72] text-ink sm:text-[22px]">
             <p>
-              You have been told there is only one track left in AI: hand the
-              wheel to ever larger models, watch apprentices and PhD students
-              wonder why to bother mastering a craft, and accept a future where
-              unliving machines do the thinking while people manage the buttons.
+              In any living moment, you can meet what is in front of you in one
+              of two ways: from what you are trying to <em>get</em>, or from
+              what you can <em>contribute</em>.
             </p>
             <p className="text-muted">
-              That bleakness is not caused by how capable the engines have
-              become. It comes from a one-degree error in where we aimed them at
-              takeoff. Fly out of Los Angeles for New York just one degree off
-              heading and the first ten minutes look fine; two thousand miles
-              later you are over open ocean.
+              Most software is engineered silently for the first posture. It
+              treats the moment like an emptiness waiting for an outcome: get a
+              draft done faster, extract a cleaner summary, lock in a user
+              profile. That transaction has its uses, yet it misses the joy of
+              why anyone plays music, learns a language, or writes carefully to
+              find out what they actually think.
             </p>
             <p>
-              Correct that heading by a few degrees and a wide-open second
-              frontier appears: harnesses built not to replace the human player,
-              but to leave behind{" "}
-              <em className="text-accent">more people you can turn to</em>.
+              We build AI tools for the second posture: moments approached out of
+              fullness, where both the work and the people who leave the room
+              are richer than when they arrived.
             </p>
           </div>
         </header>
 
-        {/* ─── CONTINUOUS ESSAY: Philosophy + Real Stakes + Live Lab ─── */}
+        {/* ─── Coherent Philosophy: Intent, Fullness & What Software Invites ─── */}
         <article
-          id="why"
-          className="pt-12 pb-14 space-y-6 text-[16.5px] leading-[1.82] text-ink/90 sm:text-[17.5px] scroll-mt-16"
+          id="philosophy"
+          className="pt-12 pb-10 space-y-6 text-[16.5px] leading-[1.82] text-ink/90 sm:text-[17.5px] scroll-mt-16"
         >
           <h2 className="text-2xl tracking-tight text-ink sm:text-3xl">
-            Why the standard human kit is not a bug to optimize away
+            Emptiness seeking a result, or fullness looking to share
           </h2>
 
           <p className="text-muted">
-            In one-design sailing or spec-series racing, every competitor gets
-            the exact same factory hull. Nobody wins by bolting on a jet engine;
-            the whole beauty of the race is seeing what a human being can do
-            inside shared limits. Human life is the ultimate one-design class: a
-            twenty-watt brain, twenty-four hours in a day, one mortal lifespan,
-            the need for sleep, family, courage, apologies, and reconciliation.
+            Notice what happens when your only goal is to get something from a
+            situation. If an outcome is all that matters, anyone who can hand you
+            that outcome holds leverage over you, and the fastest shortcut always
+            wins. Nobody plays music solely to reach the final note; if the
+            outcome were the point of a symphony, the finest piece ever written
+            would be one bar long. You play because the playing itself is alive.
           </p>
 
           <p className="text-muted">
-            That is why watching Michael Jordan at the edge of exhaustion makes
-            you want to go lace up your shoes and practice, whereas watching a
-            forklift dunk a basketball at two hundred miles an hour makes you
-            feel nothing at all. In physics, a life is power integrated over
-            time. Hand someone raw, instantaneous horsepower without the years
-            of road feel it takes to steer it and you just crash the McLaren.
+            When you recognize how much has already been given to you, in
+            teachers, craft, language, and neighbours, your posture flips. You
+            are no longer grasping to finish; you have capacity overflowing, and
+            every situation reads less like a transaction and more like an
+            invitation saying: here is what is needed right here, right now.
+            That attentiveness is what Arabic calls <em className="serif text-ink">adab</em>.
+          </p>
+
+          <h2 className="pt-4 text-2xl tracking-tight text-ink sm:text-3xl">
+            Every tool silently arranges the room
+          </h2>
+
+          <p className="text-muted">
+            Walk into a kitchen with a clean wooden board and a sharp knife and
+            your hands know what to do. Walk into an app whose main box says{" "}
+            <em>Generate my essay</em> and the room quietly tells your mind to
+            sit back and let a machine speak for you. Software does not need to
+            lecture anyone about discipline; its shape, its buttons, and what it
+            remembers naturally suggest the next step.
           </p>
 
           <p className="text-muted">
-            Even the researchers training frontier language models agree on what
-            they actually are: philosophical zombies. Nearly all our recent
-            leaps have come not from machines waking up, but from clever
-            harnesses wrapping next-word prediction in search, code, and agent
-            loops. String six or seven of those automated loops between a vague
-            prompt and an action in the world and you get a seven-jointed
-            pendulum: chaotic, unanswerable, and severed from the moment where
-            doing the work would have changed your own mind.
+            Equally, human intention rarely arrives fully formed at step one. We
+            frequently discover what we meant halfway through writing a
+            paragraph, listening to a passage twice, or hearing a colleague push
+            back. A system designed only to chase your first instruction fast
+            can bypass the exact turn where your own thinking shifts. Good
+            software keeps the door open to loop back, question an assumption,
+            and start on fresh ground whenever you see further.
           </p>
 
-          <p className="serif text-xl italic text-ink py-2">
-            If the magic is in the harness, then we can build harnesses with a
-            completely different geometry.
-          </p>
-
-          <p className="text-muted">
-            In Arabic literary and Sufi tradition, <em className="serif text-ink">adab</em>{" "}
-            means knowing what a moment, a craft, and a relationship ask of you.
-            Not politeness, closer to proportion: reading the room before you
-            speak, knowing which burden someone will gladly hand over, and
-            knowing which struggle they would be sorry to miss. For engineers
-            and researchers tired of optimizing engagement or human replacement,
-            building for proportion is a serious, wide-open technical frontier.
-          </p>
-
-          {/* LIVE INLINE LAB: Show, Don't Just Tell */}
-          <OneDegreeLab />
+          <RoomInvitationLab />
 
           <h2
             id="works"
-            className="pt-6 text-2xl tracking-tight text-ink sm:text-3xl scroll-mt-16"
+            className="pt-4 text-2xl tracking-tight text-ink sm:text-3xl scroll-mt-16"
           >
-            Five instruments exploring this second track
+            Five tools arranged around the person
           </h2>
 
           <p className="text-muted">
-            Because different crafts ask for different proportions, our tools
-            deliberately draw the line in different places rather than forcing
-            every human activity through one chat box:
+            Because a writer, a reader, a speaker, a prompt builder, and a
+            community organizer each walk into the room wanting something
+            different, every tool at Adab Studio arranges the furniture to fit
+            its real craft:
           </p>
 
           <div className="space-y-7 pt-2">
@@ -163,17 +158,15 @@ export default function Home() {
                   Cursive
                 </a>{" "}
                 <span className="serif text-base italic text-accent">
-                  leaves the sentence to the writer.
+                  keeps the sentence yours.
                 </span>
               </h3>
               <p className="mt-2 text-sm sm:text-[15.5px] leading-relaxed text-muted">
-                Let the machine search passages, compute charts from your rows,
-                and test counter-arguments in the margin, then go quiet so only
-                your words and pen ink touch the Page. Writing a paragraph and
-                realizing halfway through that you disagree with your opening
-                sentence is not friction; it is thought happening. When the
-                laptop closes, you can still reconstruct and defend what you
-                made.
+                Let AI search sources, draw computed charts, and question weak
+                links in the margin while the Page itself stays strictly
+                human-written and pen-drawn. What it invites is honest inquiry on
+                the side, followed by the joy and accountability of finding your
+                own words.
               </p>
             </div>
 
@@ -186,24 +179,22 @@ export default function Home() {
                   Sourced
                 </a>{" "}
                 <span className="serif text-base italic text-accent">
-                  makes hidden assumptions visible and lets old memories expire.
+                  keeps assumptions open to revision.
                 </span>
               </h3>
               <p className="mt-2 text-sm sm:text-[15.5px] leading-relaxed text-muted">
-                Before a conversation starts, prompt authors can test where
-                their instructions quietly drift one degree off on beginners or
-                sceptics. During and after, every inference an AI draws about a
-                person sits beside their verbatim quote, unusable until they
-                agree, with one-click power to redirect the goal or retire an
-                accurate memory from yesterday when their thinking evolves.
-                Available locally as open-source{" "}
+                Lets prompt authors preview what kind of conversation their
+                instructions actually create, and lets every person inspect the
+                exact words behind an AI claim, loop back to correct a reading,
+                or retire an old memory cleanly when their direction changes. Run
+                locally via{" "}
                 <a
                   href="https://github.com/bilalghalib/sourced-core"
                   className="text-ink underline decoration-line underline-offset-4 hover:decoration-accent"
                 >
                   sourced-core
                 </a>{" "}
-                on one SQLite file, or across apps with consent receipts.
+                or across apps with consent receipts.
               </p>
             </div>
 
@@ -211,14 +202,14 @@ export default function Home() {
               <h3 className="text-xl text-ink">
                 Versed{" "}
                 <span className="serif text-base italic text-accent">
-                  supplies a voice so the reader develops an ear.
+                  invites your ear back into the language.
                 </span>
               </h3>
               <p className="mt-2 text-sm sm:text-[15.5px] leading-relaxed text-muted">
-                Instead of flattening a classical text into an English summary,
-                Versed pronounces every Arabic phrase cleanly and lets you
-                rewind between Arabic and English sentence by sentence until you
-                hear where the meaning turns in your own ear.
+                Instead of replacing a text with a quick takeaway, Versed lets
+                you listen to a sentence in Arabic, rewind into English, and move
+                back and forth until the rhythm and turn of meaning belong to
+                you directly.
               </p>
             </div>
 
@@ -226,17 +217,14 @@ export default function Home() {
               <h3 className="text-xl text-ink">
                 Find Your People{" "}
                 <span className="serif text-base italic text-accent">
-                  buys time for the phone call that changes Thursday&apos;s plan.
+                  arranges research around neighbours and stewards.
                 </span>
               </h3>
               <p className="mt-2 text-sm sm:text-[15.5px] leading-relaxed text-muted">
-                Modeled on the Palestinian <em className="serif text-ink">awnah</em>,
-                where neighbours gather to bring in the olive harvest together.
-                Schools and communities pool their own Macs, PCs, and phones to
-                search local research and partner notices under named human
-                stewards (<em className="serif text-ink">khilafa</em>), so a
-                partner&apos;s update reaches everyone before an automated blast
-                spends the room&apos;s trust.
+                Inspired by the Palestinian <em className="serif text-ink">awnah</em>,
+                groups pool their own laptops and phones to check local
+                resources while keeping named people in charge, buying time for a
+                principal to call the pantry coordinator before plans harden.
               </p>
             </div>
 
@@ -244,35 +232,38 @@ export default function Home() {
               <h3 className="text-xl text-ink">
                 Banter{" "}
                 <span className="serif text-base italic text-accent">
-                  carries the slide layout while you talk to discover what you
-                  mean.
+                  clears slide layout out of the way of thinking out loud.
                 </span>
               </h3>
               <p className="mt-2 text-sm sm:text-[15.5px] leading-relaxed text-muted">
-                Sometimes speaking out loud to another person is how you find
-                your real argument, and nudging slide rectangles is drudgery you
-                gladly hand over. Banter structures live speech into decks saved
-                straight in your own Google Drive, never locked in a platform.
+                Talking with someone else is often how a rough idea becomes clear.
+                Banter shapes live speech into clean slides in your own Google
+                Drive so you can stay inside the conversation instead of wrestling
+                with boxes.
               </p>
             </div>
           </div>
         </article>
 
-        {/* ─── THE ADAB CHARTER: Five Orthogonal Articles Binding Us ─── */}
+        {/* ─── The Five Commitments ─── */}
         <section
-          id="articles"
+          id="charter"
           aria-labelledby="charter-heading"
-          className="border-t border-line py-16 scroll-mt-16"
+          className="border-t border-line py-14 scroll-mt-16"
         >
           <p className="text-[10px] font-bold uppercase tracking-widest text-accent">
-            The Adab Charter · Signed by Adab Studio
+            The Adab Charter
           </p>
           <h2
             id="charter-heading"
             className="mt-2 text-2xl tracking-tight text-ink sm:text-4xl"
           >
-            Five articles you can hold every tool here to
+            Five commitments every tool here keeps
           </h2>
+          <p className="mt-3 text-base leading-relaxed text-muted">
+            Zero tracking cookies, no hidden optimization for attention, and
+            five promises written directly into the code:
+          </p>
 
           <ol className="mt-8 divide-y divide-line border-y border-line">
             {ARTICLES.map((art) => (
@@ -296,13 +287,11 @@ export default function Home() {
           </ol>
 
           <p className="serif mt-10 text-lg italic leading-relaxed text-ink">
-            &ldquo;If the machine disappeared tomorrow, what would remain in the
-            work, in your community, and in you?&rdquo;
+            &ldquo;May every tool we build leave the people around it freer,
+            more capable, and with more neighbours they can turn to.&rdquo;
           </p>
         </section>
       </main>
-
-      <CharterConsentBar />
 
       <footer className="border-t border-line">
         <div className="mx-auto flex flex-wrap max-w-[760px] items-center justify-between gap-4 px-6 py-8 text-xs text-muted">
