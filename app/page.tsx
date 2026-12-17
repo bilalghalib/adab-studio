@@ -138,38 +138,18 @@ export default function Home() {
             id="works"
             className="pt-4 text-2xl tracking-tight text-ink sm:text-3xl scroll-mt-16"
           >
-            Five tools arranged around the person
+            The tools, arranged around the person
           </h2>
 
           <p className="text-muted">
-            Because a writer, a reader, a speaker, a prompt builder, and a
-            community organizer each walk into the room wanting something
-            different, every tool at Adab Studio arranges the furniture to fit
-            its real craft:
+            Because a writer, a reader, a prompt builder, and a community
+            organizer each walk into the room wanting something different, every
+            tool at Adab Studio arranges the furniture to fit its real craft.
+            Sourced sits underneath them all, keeping the exact words behind
+            every claim so a person can check it and correct it:
           </p>
 
           <div className="space-y-7 pt-2">
-            <div className="border-l-2 border-accent pl-5">
-              <h3 className="text-xl text-ink">
-                <a
-                  href="https://cursivegpt.com"
-                  className="underline decoration-accent/40 underline-offset-4 hover:decoration-accent"
-                >
-                  Cursive
-                </a>{" "}
-                <span className="serif text-base italic text-accent">
-                  keeps the sentence yours.
-                </span>
-              </h3>
-              <p className="mt-2 text-sm sm:text-[15.5px] leading-relaxed text-muted">
-                Let AI search sources, draw computed charts, and question weak
-                links in the margin while the Page itself stays strictly
-                human-written and pen-drawn. What it invites is honest inquiry on
-                the side, followed by the joy and accountability of finding your
-                own words.
-              </p>
-            </div>
-
             <div className="border-l-2 border-accent pl-5">
               <h3 className="text-xl text-ink">
                 <a
@@ -194,13 +174,72 @@ export default function Home() {
                 >
                   sourced-core
                 </a>{" "}
-                or across apps with consent receipts.
+                or across apps with consent receipts, or{" "}
+                <a
+                  href="https://bilalghalib.com/tools/sourced-playground/"
+                  className="text-ink underline decoration-line underline-offset-4 hover:decoration-accent"
+                >
+                  try it in your browser
+                </a>
+                .
               </p>
             </div>
 
-            <div className="border-l-2 border-line pl-5">
+            <div className="border-l-2 border-accent pl-5">
               <h3 className="text-xl text-ink">
-                Versed{" "}
+                <a
+                  href="https://write.adab.studio"
+                  className="underline decoration-accent/40 underline-offset-4 hover:decoration-accent"
+                >
+                  Throughline
+                </a>{" "}
+                <span className="serif text-base italic text-accent">
+                  shows how the writing was made.
+                </span>
+              </h3>
+              <p className="mt-2 text-sm sm:text-[15.5px] leading-relaxed text-muted">
+                Each part of a piece says what it is for, and readers can mark a
+                sentence and open the sources underneath it. You can read{" "}
+                <a
+                  href="https://write.adab.studio/p/4419bf2f51"
+                  className="text-ink underline decoration-line underline-offset-4 hover:decoration-accent"
+                >
+                  Re-enchanting the World
+                </a>{" "}
+                and open &ldquo;How this was written&rdquo; to see it for
+                yourself.
+              </p>
+            </div>
+
+            <div className="border-l-2 border-accent pl-5">
+              <h3 className="text-xl text-ink">
+                <a
+                  href="https://cursivegpt.com"
+                  className="underline decoration-accent/40 underline-offset-4 hover:decoration-accent"
+                >
+                  Cursive
+                </a>{" "}
+                <span className="serif text-base italic text-accent">
+                  keeps the sentence yours.
+                </span>
+              </h3>
+              <p className="mt-2 text-sm sm:text-[15.5px] leading-relaxed text-muted">
+                Let AI search sources, draw computed charts, and question weak
+                links in the margin while the Page itself stays strictly
+                human-written and pen-drawn. What it invites is honest inquiry on
+                the side, followed by the joy and accountability of finding your
+                own words.
+              </p>
+            </div>
+
+            <div className="border-l-2 border-accent pl-5">
+              <h3 className="text-xl text-ink">
+                <a
+                  href="https://www.versed.page"
+                  className="underline decoration-accent/40 underline-offset-4 hover:decoration-accent"
+                >
+                  Versed
+                </a>{" "}
                 <span className="serif text-base italic text-accent">
                   invites your ear back into the language.
                 </span>
@@ -209,13 +248,25 @@ export default function Home() {
                 Instead of replacing a text with a quick takeaway, Versed lets
                 you listen to a sentence in Arabic, rewind into English, and move
                 back and forth until the rhythm and turn of meaning belong to
-                you directly.
+                you directly. You can{" "}
+                <a
+                  href="https://www.versed.page/read/bilal-ghalib.fight-flight-freeze-or-laugh"
+                  className="text-ink underline decoration-line underline-offset-4 hover:decoration-accent"
+                >
+                  listen to my thesis
+                </a>{" "}
+                this way.
               </p>
             </div>
 
-            <div className="border-l-2 border-line pl-5">
+            <div className="border-l-2 border-accent pl-5">
               <h3 className="text-xl text-ink">
-                Find Your People{" "}
+                <a
+                  href="https://discover-together-crsli.vercel.app"
+                  className="underline decoration-accent/40 underline-offset-4 hover:decoration-accent"
+                >
+                  Find Your People
+                </a>{" "}
                 <span className="serif text-base italic text-accent">
                   arranges research around neighbours and stewards.
                 </span>
@@ -225,9 +276,34 @@ export default function Home() {
                 groups pool their own laptops and phones to check local
                 resources while keeping named people in charge, buying time for a
                 principal to call the pantry coordinator before plans harden.
+                See{" "}
+                <a
+                  href="https://discover-together-crsli.vercel.app"
+                  className="text-ink underline decoration-line underline-offset-4 hover:decoration-accent"
+                >
+                  the school version
+                </a>{" "}
+                with a made-up school, or try the same steps with a friend in
+                the{" "}
+                <a
+                  href="https://bilalghalib.com/tools/sourced-playground/"
+                  className="text-ink underline decoration-line underline-offset-4 hover:decoration-accent"
+                >
+                  Sourced playground
+                </a>
+                .
               </p>
             </div>
+          </div>
 
+          <h2
+            id="experiments"
+            className="pt-6 text-xl tracking-tight text-ink scroll-mt-16"
+          >
+            Experiments
+          </h2>
+
+          <div className="space-y-7">
             <div className="border-l-2 border-line pl-5">
               <h3 className="text-xl text-ink">
                 Banter{" "}
@@ -315,6 +391,24 @@ export default function Home() {
               className="hover:text-ink transition-colors"
             >
               sourced-core
+            </a>
+            <a
+              href="https://write.adab.studio"
+              className="hover:text-ink transition-colors"
+            >
+              Throughline
+            </a>
+            <a
+              href="https://www.versed.page"
+              className="hover:text-ink transition-colors"
+            >
+              Versed
+            </a>
+            <a
+              href="https://discover-together-crsli.vercel.app"
+              className="hover:text-ink transition-colors"
+            >
+              Find Your People
             </a>
             <span>&copy; {new Date().getFullYear()}</span>
           </div>
