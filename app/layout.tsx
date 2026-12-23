@@ -21,6 +21,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        {/* Visit counts (Umami on our own server, no cookies). Live addresses only. */}
+        <script
+          defer
+          src="https://stats.bilalghalib.com/script.js"
+          data-website-id="0d66000a-1838-404e-a83b-3855fe7a87cb"
+          data-domains="adab.studio,www.adab.studio"
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
